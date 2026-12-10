@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### 2.3.8 (2026-12-10)
+
+
+* generate CDN packages ([0854325](https://github.com/paypal/paypal-sdk-logos/commit/0854325fee761bbf1fb6460e8a9b624e61ac5212))
+
 ### 2.3.7 (2026-04-22)
 
 
