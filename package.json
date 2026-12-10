@@ -107,6 +107,9 @@
     "@krakenjs/belter": "^2.0.0",
     "@krakenjs/jsx-pragmatic": "^3.0.0"
   },
+  "overrides": {
+    "webpack": "^4.47.0"
+  },
   "lint-staged": {
     "**/*": "prettier --write --ignore-unknown"
   }
