@@ -1,4 +1,4 @@
-## PayPal SDK Logos
+## PayPal SDK Logos!
 
 [![build status][build-badge]][build]
 [![code coverage][coverage-badge]][coverage]
