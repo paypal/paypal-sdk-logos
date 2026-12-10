@@ -260,8 +260,8 @@ async function buildLogos() {
 
   if (shouldCommit) {
     await $`git add cdn src/constants.js`;
+    // pushed together with the release commit and tag by scripts/release.sh
     await $`git commit -m "chore: generate CDN packages"`;
-    await $`git push`;
   }
 }
 
